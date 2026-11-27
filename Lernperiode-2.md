@@ -77,3 +77,16 @@ Heute habe ich gut gearbeitet, ich habe mir ein Video zu den Unity-Grundlagen an
 
 ## Lernperiode Reflexion
 Diese Lernperiode war grösstenteils Positiv und ich habe mit der Zeit immer besere wege gefunden um konzentriert zu lernen manchmal war es ein bischen zu heiss war ablenkend war (man müsste einen besseren Schattenplatz finden), aber sonst hat es gut funktioniert. An meinem neuen Programm das man ins unendliche erweitern können soll gab es nicht so grosse Fortschritte , doch im generell programieren habe ich mich sehr verbessert.
+
+
+
+
+
+### Planung 27.11.2026
+3 bis 5 klar messbare Arbeitspakete.
+
+- [x] 162 Weiter machen 
+- [x] Gym manager - Präsenation
+- [x] Vibe Coding
+
+
