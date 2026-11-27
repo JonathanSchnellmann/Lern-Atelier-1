@@ -90,3 +90,5 @@ Diese Lernperiode war grösstenteils Positiv und ich habe mit der Zeit immer bes
 - [x] Vibe Coding
 
 
+
+Heute habe ich sehr gut gearbeitet aber die Aufgaben waren auch nicht die Konplezesten trotzdem war das ein sehr positiver ILA tag und wenn es nächste Woche wieder gleich gut ist, ist das fantastisch. Ich bin mit meinen Zielen gut zum Ende gekommen und kann voller Selbstvertrauen in die nächstee PRüfung gehen. Das einzige was vileicht noch kleines Ausbau potenzial hat ist die GEschwindikeit beim Arbeiten da könnte ich mich noch verbessern aber sonst lief es heute wirklich 1A.
