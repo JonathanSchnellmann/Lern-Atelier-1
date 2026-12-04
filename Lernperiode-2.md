@@ -76,7 +76,7 @@ Heute habe ich gut gearbeitet, ich habe mir ein Video zu den Unity-Grundlagen an
 
 
 ## Lernperiode Reflexion
-Diese Lernperiode war grösstenteils Positiv und ich habe mit der Zeit immer besere wege gefunden um konzentriert zu lernen manchmal war es ein bischen zu heiss war ablenkend war (man müsste einen besseren Schattenplatz finden), aber sonst hat es gut funktioniert. An meinem neuen Programm das man ins unendliche erweitern können soll gab es nicht so grosse Fortschritte , doch im generell programieren habe ich mich sehr verbessert.
+Diese Lernperiode war grösstenteils Positiv und ich habe mit der Zeit immer besere wege gefunden um konzentriert zu lernen manchmal war es ein bischen zu laut war, aber sonst hat es gut funktioniert. An meinem neuen Programm das man ins unendliche erweitern können soll gab es nicht so grosse Fortschritte , doch im generell programieren habe ich mich sehr verbessert.
 
 
 
@@ -92,3 +92,16 @@ Diese Lernperiode war grösstenteils Positiv und ich habe mit der Zeit immer bes
 
 
 Heute habe ich sehr gut gearbeitet aber die Aufgaben waren auch nicht die Konplezesten trotzdem war das ein sehr positiver ILA tag und wenn es nächste Woche wieder gleich gut ist, ist das fantastisch. Ich bin mit meinen Zielen gut zum Ende gekommen und kann voller Selbstvertrauen in die nächstee PRüfung gehen. Das einzige was vileicht noch kleines Ausbau potenzial hat ist die GEschwindikeit beim Arbeiten da könnte ich mich noch verbessern aber sonst lief es heute wirklich 1A.
+
+### Planung 04.12.2026
+3 bis 5 klar messbare Arbeitspakete.
+
+- [x] 162 Weiter machen 
+- [x] Umlet zum laufen bringen
+- [x] Vibe Coding
+
+
+Heute habe ich ein bischen gevibecodet doch ohne claude pro ist das nicht wirklich effiezient. Ichhabe am Projekt gut gearbeitet aber verstehe es trotzdem noch nicht so gut da ich übernächste woche eine Prüfung über das Thema habe muss ich das nächste Woche und nochmal zuhause Anschauen das die Prüfung gut rauskommen wird. Umlet läuft zum Glück jetzt wo ich java installiert habe und ich kann damit arbeiten. Nächste Woche also voll Fokus auf Prüfung des Modul 162 lernen.
+
+
+
